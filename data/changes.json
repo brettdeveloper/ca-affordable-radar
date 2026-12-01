@@ -1,5 +1,104 @@
 [
   {
+    "added": "X · Inclement Weather Shelter beds activated for November 30, 2026. · Click Here",
+    "at": "2026-11-30T20:34:14-08:00",
+    "id": "bc50e93a1cd9d8a086dc4175",
+    "new_docs": {},
+    "new_links": {
+      "https://sdhc.org/homelessness-solutions/": "Click Here"
+    },
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "fund-san-diego-fy27",
+    "title": "FY 2027 rental development NOFA issuance",
+    "type": "change",
+    "url": "https://sdhc.org/news-release/fy2027-nofa/"
+  },
+  {
+    "added": "X · Inclement Weather Shelter beds activated for November 30, 2026. · Click Here",
+    "at": "2026-11-30T20:34:14-08:00",
+    "id": "b6a27243bdd681c2ce452779",
+    "new_docs": {},
+    "new_links": {
+      "https://sdhc.org/homelessness-solutions/": "Click Here"
+    },
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "sdhc-development",
+    "title": "Available development funds",
+    "type": "change",
+    "url": "https://sdhc.org/doing-business-with-us/developers/available-funding/"
+  },
+  {
+    "added": "2027 Notices · South SF Community Impact PY27-28 NOFA(PDF, 463KB) · December 1, 2026",
+    "at": "2026-11-30T20:34:14-08:00",
+    "id": "a39a809a68a6ec73d151bf26",
+    "new_docs": {
+      "https://www.ssfca.gov/files/assets/public/v/1/economic-amp-community-development/documents/cdbg/nofa/south-sf-community-impact-py27-28-nofa.pdf": "South SF Community Impact PY27-28 NOFA(PDF, 463KB)"
+    },
+    "new_links": {},
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "fund-south-san-francisco-2",
+    "title": "CDBG funding notices",
+    "type": "change",
+    "url": "https://www.ssfca.gov/Departments/Economic-and-Community-Development/Divisions/Housing-Division/Community-Development-Block-Grant/CDBG-Notices"
+  },
+  {
+    "added": "Preliminary Recommendation List of Awards",
+    "at": "2026-11-30T20:34:14-08:00",
+    "id": "31fa12c914a34fa80ed93004",
+    "new_docs": {
+      "https://www.treasurer.ca.gov/sites/default/files/2026-11/Round_3_2026_Preliminary_Recommendation_List.pdf": "Preliminary Recommendation List of Awards"
+    },
+    "new_links": {},
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "ctcac-rounds",
+    "title": "2026 4% and 9% applications and awards",
+    "type": "change",
+    "url": "https://www.treasurer.ca.gov/ctcac/2026/application"
+  },
+  {
+    "added": "Expanded Camino Online Guides · Planning to build a deck, retaining wall or fence? Our expanded Camino Online Guides help property owners and design professionals better understand permitting requirements for residential improvement projects. · Expanded Camino Online Guides · Prepare Your Application Package · Getting ready to submit a building permit application? Our Prepare Your Application Package webpage provides guidance on preparing documents for electronic submission through ePlan. · Prep",
+    "at": "2026-11-30T20:34:14-08:00",
+    "id": "23d682e5ea9b706df34e4ccb",
+    "new_docs": {},
+    "new_links": {
+      "https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/ApplyforaBuildingPermit/PrepareYourApplicationPackage.aspx": "Prepare Your Application Package",
+      "https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/ApplyforaBuildingPermit/ResidentialPermits/CaminoIntroductionPage.aspx": "Expanded Camino Online Guides"
+    },
+    "removed": "Now Hiring: Housing Program Manager · We are seeking an experienced Housing Program Manager to lead housing programs and advance affordable housing policy, development, funding, and preservation. Join our Planning Division to collaborate with community partners, guide a team of professionals, and develop solutions that help address housing needs throughout Santa Cruz County. Apply today! · Now Hiring: Housing Program Manager · Get involved · Volunteer or attend public meetings, events, etc to ge",
+    "removed_docs": {},
+    "removed_links": {
+      "https://cdi.santacruzcountyca.gov/UPC/GetInvolved.aspx": "Get involved"
+    },
+    "source": "santa-cruz-county",
+    "title": "Housing announcements",
+    "type": "change",
+    "url": "https://cdi.santacruzcountyca.gov/Planning/Housing.aspx"
+  },
+  {
+    "added": "X · Inclement Weather Shelter beds activated for November 30, 2026. · Click Here",
+    "at": "2026-11-30T20:34:14-08:00",
+    "id": "2044706b252f72ac9b4c325b",
+    "new_docs": {},
+    "new_links": {
+      "https://sdhc.org/homelessness-solutions/": "Click Here"
+    },
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "sdhc-press",
+    "title": "Commission funding announcements",
+    "type": "change",
+    "url": "https://sdhc.org/about-us/media-center/news-releases/"
+  },
+  {
     "added": "Last Updated | November 27, 2026 at 5:05 PM (UTC+00:00) · File size: 925 KB · Last updated Nov 27, 2026",
     "at": "2026-11-27T14:35:08-08:00",
     "id": "933b5fa4710feaaa2f42fd66",
