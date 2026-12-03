@@ -1,19 +1,20 @@
 {
   "documents": {
-    "https://www.treasurer.ca.gov/sites/default/files/2026-03/approved.pdf": "Approved Regulations (Adopted December 10, 2025)",
-    "https://www.treasurer.ca.gov/sites/default/files/2026-03/final-proposed-regulation-changes-with-response-to-comments.pdf": "Memo and Proposed Regulations with Final Statement of Reasons (December 4, 2025)",
-    "https://www.treasurer.ca.gov/sites/default/files/cdlac/2026-CDLAC-Proposed-Regulations.pdf": "December 9, 2026 Proposed Regulations",
+    "https://www.treasurer.ca.gov/sites/default/files/2026-03/approved.pdf": "December 10, 2025 Adopted Regulations",
+    "https://www.treasurer.ca.gov/sites/default/files/2026-03/final-proposed-regulation-changes-with-response-to-comments.pdf": "Memorandum and Proposed Regulations with Final Statement of Reasons (December 4, 2025)",
     "https://www.treasurer.ca.gov/sites/default/files/cdlac/2026-CDLAC-Public-Hearing-Notice.pdf": "Notice of Public Hearing",
-    "https://www.treasurer.ca.gov/sites/default/files/cdlac/2026-Memo-and-Proposed-Regulation-Changes-with-ISOR.pdf": "Memo and Proposed Regulation Changes with Initial Statement of Reasons"
+    "https://www.treasurer.ca.gov/sites/default/files/cdlac/2026-Memo-and-Proposed-Regulation-Changes-with-ISOR.pdf": "Memorandum and Proposed Regulation Changes with Initial Statement of Reasons",
+    "https://www.treasurer.ca.gov/sites/default/files/cdlac/REMEDIATED%20CDLAC%20FSOR%202026.pdf": "Final Proposed Regulation Changes, Statement of Reasons, and Response to Comments"
   },
   "lines": [
     "California Debt Limit Allocation Committee",
     "Adopted and Proposed Regulations",
     "December 9, 2026 Proposed Regulations",
+    "Final Proposed Regulation Changes, Statement of Reasons, and Response to Comments",
+    "Memorandum and Proposed Regulation Changes with Initial Statement of Reasons",
     "Notice of Public Hearing",
-    "Memo and Proposed Regulation Changes with Initial Statement of Reasons",
-    "Approved Regulations (Adopted December 10, 2025)",
-    "Memo and Proposed Regulations with Final Statement of Reasons (December 4, 2025)",
+    "December 10, 2025 Adopted Regulations",
+    "Memorandum and Proposed Regulations with Final Statement of Reasons (December 4, 2025)",
     "Prior Year Regulation Changes",
     "Connect With Us",
     "Mail - STO Contacts"
@@ -23,11 +24,11 @@
     "https://www.treasurer.ca.gov/cdlac/contact": "Mail - STO",
     "https://www.treasurer.ca.gov/cdlac/prior-regulations": "Prior Year Regulation Changes",
     "https://www.treasurer.ca.gov/cdlac/sign-up": "Contacts",
-    "https://www.treasurer.ca.gov/sites/default/files/2026-03/approved.pdf": "Approved Regulations (Adopted December 10, 2025)",
-    "https://www.treasurer.ca.gov/sites/default/files/2026-03/final-proposed-regulation-changes-with-response-to-comments.pdf": "Memo and Proposed Regulations with Final Statement of Reasons (December 4, 2025)",
-    "https://www.treasurer.ca.gov/sites/default/files/cdlac/2026-CDLAC-Proposed-Regulations.pdf": "December 9, 2026 Proposed Regulations",
+    "https://www.treasurer.ca.gov/sites/default/files/2026-03/approved.pdf": "December 10, 2025 Adopted Regulations",
+    "https://www.treasurer.ca.gov/sites/default/files/2026-03/final-proposed-regulation-changes-with-response-to-comments.pdf": "Memorandum and Proposed Regulations with Final Statement of Reasons (December 4, 2025)",
     "https://www.treasurer.ca.gov/sites/default/files/cdlac/2026-CDLAC-Public-Hearing-Notice.pdf": "Notice of Public Hearing",
-    "https://www.treasurer.ca.gov/sites/default/files/cdlac/2026-Memo-and-Proposed-Regulation-Changes-with-ISOR.pdf": "Memo and Proposed Regulation Changes with Initial Statement of Reasons"
+    "https://www.treasurer.ca.gov/sites/default/files/cdlac/2026-Memo-and-Proposed-Regulation-Changes-with-ISOR.pdf": "Memorandum and Proposed Regulation Changes with Initial Statement of Reasons",
+    "https://www.treasurer.ca.gov/sites/default/files/cdlac/REMEDIATED%20CDLAC%20FSOR%202026.pdf": "Final Proposed Regulation Changes, Statement of Reasons, and Response to Comments"
   },
   "title": "Adopted and Proposed Regulations | State of California Office of the State Treasurer"
 }
