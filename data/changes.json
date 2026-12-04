@@ -1,5 +1,94 @@
 [
   {
+    "added": "Final 2027 CTCAC/HCD Opportunity Map and Neighborhood Change Map Memorandum",
+    "at": "2026-12-04T13:53:54-08:00",
+    "id": "fc7ca30e45a783a4b7c58919",
+    "new_docs": {
+      "https://treasurer.ca.gov/sites/default/files/ctcac/2027_NCM_FAQ_120226.pdf": "Frequently Asked Questions",
+      "https://treasurer.ca.gov/sites/default/files/ctcac/2027_NCM_Methodology_120226.pdf": "Draft 2027 Mapping Methodology",
+      "https://treasurer.ca.gov/sites/default/files/ctcac/2027_OM_FAQ_120226.pdf": "Frequently Asked Questions",
+      "https://treasurer.ca.gov/sites/default/files/ctcac/2027_OM_Methodology_120226.pdf": "Draft 2027 Mapping Methodology",
+      "https://treasurer.ca.gov/sites/default/files/ctcac/CTCAC-HCD_2027_AFFH_Mapping_Tool_response_to_comments_memo_FINAL.pdf": "Final 2027 CTCAC/HCD Opportunity Map and Neighborhood Change Map Memorandum"
+    },
+    "new_links": {},
+    "removed": "",
+    "removed_docs": {
+      "https://treasurer.ca.gov/sites/default/files/ctcac/2027_NCM_FAQ_102226.pdf": "Frequently Asked Questions",
+      "https://treasurer.ca.gov/sites/default/files/ctcac/2027_NCM_Methodology_102226.pdf": "Draft 2027 Mapping Methodology",
+      "https://treasurer.ca.gov/sites/default/files/ctcac/2027_OM_FAQ_102226.pdf": "Frequently Asked Questions",
+      "https://treasurer.ca.gov/sites/default/files/ctcac/2027_OM_Methodology_102226.pdf": "Draft 2027 Mapping Methodology"
+    },
+    "removed_links": {},
+    "source": "ctcac-opportunity-map",
+    "title": "Opportunity and Neighborhood Change maps",
+    "type": "change",
+    "url": "https://www.treasurer.ca.gov/ctcac/opportunity"
+  },
+  {
+    "added": "",
+    "at": "2026-12-04T13:53:54-08:00",
+    "id": "a63123661708d8acec31129a",
+    "new_docs": {
+      "https://www.treasurer.ca.gov/sites/default/files/cdlac/CDLAC%20December%209%2C%202026%20E-Binder.pdf": "E-Binder"
+    },
+    "new_links": {},
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "cdlac-meetings-2026",
+    "title": "2026 meeting agendas and materials",
+    "type": "change",
+    "url": "https://www.treasurer.ca.gov/meeting/2026"
+  },
+  {
+    "added": "26-01102 · 2026-12-08 · Agenda Ready · … 26-01102 · 2026-12-08 · Agenda Ready · Consider recommendations … Ready · Consider recommendations regarding approval of Annual Action Plan Amendment and Community Development Block Grant (CDBG) Subrecipient Agreements, as follows: a) Approve and authorize the Chair of the Board, pursuant … a) Approve and authorize the Chair of the Board, pursuant to the … and authorize the Chair of the Board, pursuant to the Fiscal Year (FY) 2026-2027 Annual Action Plan ",
+    "at": "2026-12-04T13:53:54-08:00",
+    "id": "9296dacaaf72c32378b5f67c",
+    "new_docs": {},
+    "new_links": {
+      "https://webapi.legistar.com/v1/santabarbara/matters/29570": "File 26-01102 · Consider recommendations regarding approval of Annual Action Plan Amendment and Community Development Block Grant (CDBG) Subrecipient Agreem"
+    },
+    "removed": "23-00325 · 2023-04-04 · Agenda Ready · … 23-00325 · 2023-04-04 · Agenda Ready · Consider recommendations … Ready · Consider recommendations regarding the execution of a Professional Services Agreement for … recommendations regarding the execution of a Professional Services Agreement for $80,848.00 with Fighting Back Santa Maria Valley (FBSMV) for grant support services required by the Youth Homelessness Demonstration Program … support services required by the Youth Homelessness Demonstration Pro",
+    "removed_docs": {},
+    "removed_links": {
+      "https://webapi.legistar.com/v1/santabarbara/matters/25154": "File 23-00325 · Consider recommendations regarding the execution of a Professional Services Agreement for $80,848.00 with Fighting Back Santa Maria Valley ("
+    },
+    "source": "sb-county-board",
+    "title": "Housing funding agenda items and awards",
+    "type": "change",
+    "url": "https://santabarbara.legistar.com/Legislation.aspx"
+  },
+  {
+    "added": "",
+    "at": "2026-12-04T13:53:54-08:00",
+    "id": "8e857ff25ba6f5ca4948f16b",
+    "new_docs": {
+      "https://treasurer.ca.gov/sites/default/files/ctcac/CTCAC_12-9-26_E-Binder.pdf": "E-Binder"
+    },
+    "new_links": {},
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "ctcac-meetings-2026",
+    "title": "2026 meeting agendas and materials",
+    "type": "change",
+    "url": "https://www.treasurer.ca.gov/ctcac/meeting/2026"
+  },
+  {
+    "added": "Last Updated | December 4, 2026 at 5:15 PM (UTC+00:00) · File size: 932 KB · Last updated Dec 4, 2026",
+    "at": "2026-12-04T13:53:54-08:00",
+    "id": "8a155fb78a98a65ab8ca7e2a",
+    "new_docs": {},
+    "new_links": {},
+    "removed": "Last Updated | November 27, 2026 at 5:05 PM (UTC+00:00) · File size: 925 KB · Last updated Nov 27, 2026",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "hcd-land-catalog",
+    "title": "Surplus notice data catalog",
+    "type": "change",
+    "url": "https://data.ca.gov/@california-department-of-housing-and-community-development/surplus-land-act-notices-of-availability-received"
+  },
+  {
     "added": "The City of San Mateo’s 2027-28 Notice of Funding Availability (NOFA) for Community Funding through the Community Development Block Grant (CDBG) and Permanent Local Housing Allocation (PLHA) programs is now available as of December 1, 2026. All applications are due on January 14, 2027 by 4:00 PM. The San Mateo Community Funding (Public Services) Program operates on a two-year cycle, and we are currently in the second year of the funding cycle in 2027-28. CDBG applicants must be recipients from t",
     "at": "2026-12-03T08:25:09-08:00",
     "id": "f9590d4141eeffa8bc95d34d",

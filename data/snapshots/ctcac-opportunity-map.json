@@ -1,9 +1,10 @@
 {
   "documents": {
-    "https://treasurer.ca.gov/sites/default/files/ctcac/2027_NCM_FAQ_102226.pdf": "Frequently Asked Questions",
-    "https://treasurer.ca.gov/sites/default/files/ctcac/2027_NCM_Methodology_102226.pdf": "Draft 2027 Mapping Methodology",
-    "https://treasurer.ca.gov/sites/default/files/ctcac/2027_OM_FAQ_102226.pdf": "Frequently Asked Questions",
-    "https://treasurer.ca.gov/sites/default/files/ctcac/2027_OM_Methodology_102226.pdf": "Draft 2027 Mapping Methodology",
+    "https://treasurer.ca.gov/sites/default/files/ctcac/2027_NCM_FAQ_120226.pdf": "Frequently Asked Questions",
+    "https://treasurer.ca.gov/sites/default/files/ctcac/2027_NCM_Methodology_120226.pdf": "Draft 2027 Mapping Methodology",
+    "https://treasurer.ca.gov/sites/default/files/ctcac/2027_OM_FAQ_120226.pdf": "Frequently Asked Questions",
+    "https://treasurer.ca.gov/sites/default/files/ctcac/2027_OM_Methodology_120226.pdf": "Draft 2027 Mapping Methodology",
+    "https://treasurer.ca.gov/sites/default/files/ctcac/CTCAC-HCD_2027_AFFH_Mapping_Tool_response_to_comments_memo_FINAL.pdf": "Final 2027 CTCAC/HCD Opportunity Map and Neighborhood Change Map Memorandum",
     "https://treasurer.ca.gov/sites/default/files/ctcac/CTCAC-HCD_2027_Opportunity_Map_Memo_102326.pdf": "Summary of Map Updates",
     "https://treasurer.ca.gov/sites/default/files/ctcac/final_neighborhood-change_map-statewide-summary-table.xlsx": "Draft 2027 Statewide Summary Table",
     "https://treasurer.ca.gov/sites/default/files/ctcac/final_opp_2027_public.xlsx": "Draft 2027 Statewide Summary Table",
@@ -24,6 +25,7 @@
     "CTCAC/HCD Opportunity Area Maps",
     "2027 Opportunity and Neighborhood Change Maps - Draft",
     "Draft 2027 Opportunity and Neighborhood Change Maps",
+    "Final 2027 CTCAC/HCD Opportunity Map and Neighborhood Change Map Memorandum",
     "Summary of Map Updates",
     "Draft 2027 Opportunity Maps",
     "Draft 2027 Mapping Methodology",
@@ -65,10 +67,11 @@
     "Mail - STO Contacts"
   ],
   "links": {
-    "https://treasurer.ca.gov/sites/default/files/ctcac/2027_NCM_FAQ_102226.pdf": "Frequently Asked Questions",
-    "https://treasurer.ca.gov/sites/default/files/ctcac/2027_NCM_Methodology_102226.pdf": "Draft 2027 Mapping Methodology",
-    "https://treasurer.ca.gov/sites/default/files/ctcac/2027_OM_FAQ_102226.pdf": "Frequently Asked Questions",
-    "https://treasurer.ca.gov/sites/default/files/ctcac/2027_OM_Methodology_102226.pdf": "Draft 2027 Mapping Methodology",
+    "https://treasurer.ca.gov/sites/default/files/ctcac/2027_NCM_FAQ_120226.pdf": "Frequently Asked Questions",
+    "https://treasurer.ca.gov/sites/default/files/ctcac/2027_NCM_Methodology_120226.pdf": "Draft 2027 Mapping Methodology",
+    "https://treasurer.ca.gov/sites/default/files/ctcac/2027_OM_FAQ_120226.pdf": "Frequently Asked Questions",
+    "https://treasurer.ca.gov/sites/default/files/ctcac/2027_OM_Methodology_120226.pdf": "Draft 2027 Mapping Methodology",
+    "https://treasurer.ca.gov/sites/default/files/ctcac/CTCAC-HCD_2027_AFFH_Mapping_Tool_response_to_comments_memo_FINAL.pdf": "Final 2027 CTCAC/HCD Opportunity Map and Neighborhood Change Map Memorandum",
     "https://treasurer.ca.gov/sites/default/files/ctcac/CTCAC-HCD_2027_Opportunity_Map_Memo_102326.pdf": "Summary of Map Updates",
     "https://treasurer.ca.gov/sites/default/files/ctcac/final_neighborhood-change_map-statewide-summary-table.xlsx": "Draft 2027 Statewide Summary Table",
     "https://treasurer.ca.gov/sites/default/files/ctcac/final_opp_2027_public.xlsx": "Draft 2027 Statewide Summary Table",
