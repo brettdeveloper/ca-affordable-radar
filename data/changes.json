@@ -1,5 +1,67 @@
 [
   {
+    "added": "X · Inclement Weather Shelter beds activated for December 5, 2026. · Click Here",
+    "at": "2026-12-05T13:49:20-08:00",
+    "id": "f372b60275a96ba588811f33",
+    "new_docs": {},
+    "new_links": {
+      "https://sdhc.org/homelessness-solutions/": "Click Here"
+    },
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "fund-san-diego-fy27",
+    "title": "FY 2027 rental development NOFA issuance",
+    "type": "change",
+    "url": "https://sdhc.org/news-release/fy2027-nofa/"
+  },
+  {
+    "added": "X · Inclement Weather Shelter beds activated for December 5, 2026. · Click Here",
+    "at": "2026-12-05T13:49:20-08:00",
+    "id": "cc9e8a23ee4e9bc32bddc223",
+    "new_docs": {},
+    "new_links": {
+      "https://sdhc.org/homelessness-solutions/": "Click Here"
+    },
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "sdhc-development",
+    "title": "Available development funds",
+    "type": "change",
+    "url": "https://sdhc.org/doing-business-with-us/developers/available-funding/"
+  },
+  {
+    "added": "December 4, 2026",
+    "at": "2026-12-05T13:49:20-08:00",
+    "id": "5be34c5833d45bd986e38265",
+    "new_docs": {},
+    "new_links": {},
+    "removed": "Due December 4, 2026",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "hdfc-rules",
+    "title": "Regulations and adoption timeline",
+    "type": "change",
+    "url": "https://www.hdfc.ca.gov/regulations/"
+  },
+  {
+    "added": "X · Inclement Weather Shelter beds activated for December 5, 2026. · Click Here",
+    "at": "2026-12-05T13:49:20-08:00",
+    "id": "10bde1fe7005fc71231fea98",
+    "new_docs": {},
+    "new_links": {
+      "https://sdhc.org/homelessness-solutions/": "Click Here"
+    },
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "sdhc-press",
+    "title": "Commission funding announcements",
+    "type": "change",
+    "url": "https://sdhc.org/about-us/media-center/news-releases/"
+  },
+  {
     "added": "Final 2027 CTCAC/HCD Opportunity Map and Neighborhood Change Map Memorandum",
     "at": "2026-12-04T13:53:54-08:00",
     "id": "fc7ca30e45a783a4b7c58919",
