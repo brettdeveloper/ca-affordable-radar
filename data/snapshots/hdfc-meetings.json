@@ -1,5 +1,7 @@
 {
-  "documents": {},
+  "documents": {
+    "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/meeting-20261218-agenda-notice.pdf": "Notice & Agenda (PDF)"
+  },
   "lines": [
     "Committee Meetings",
     "HDFC’s Executive Committee serves as the leadership body guiding the Housing Development and Finance Committee’s strategic direction and governance. The committee hosts hybrid meetings, with in–person and remote options to attend. Both options have opportunities for public comment.",
@@ -12,6 +14,8 @@
     "520 Capitol Mall",
     "Lower–Level Conference Room",
     "Sacramento, CA 95814",
+    "Meeting Materials:",
+    "Notice & Agenda (PDF)",
     "Upcoming Meetings",
     "No future meetings in this filter.",
     "Meeting Archive",
@@ -34,7 +38,8 @@
     "https://www.hdfc.ca.gov/committee-meeting-september-9-2026/": "September 9, 2026",
     "https://www.hdfc.ca.gov/committee-meetings/executive-committee/": "About the Committee",
     "https://www.hdfc.ca.gov/june-2026-committee-meeting/": "June 15, 2026",
-    "https://www.hdfc.ca.gov/may-2026-committee-meeting/": "May 26, 2026"
+    "https://www.hdfc.ca.gov/may-2026-committee-meeting/": "May 26, 2026",
+    "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/meeting-20261218-agenda-notice.pdf": "Notice & Agenda (PDF)"
   },
   "title": "Committee Meetings – Housing Development and Finance Committee"
 }

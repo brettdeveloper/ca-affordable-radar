@@ -1,5 +1,97 @@
 [
   {
+    "added": "Inclement Weather Shelter beds activated for December 8, 2026.",
+    "at": "2026-12-08T16:35:59-08:00",
+    "id": "df635d8584cd4294d0e84788",
+    "new_docs": {},
+    "new_links": {},
+    "removed": "Inclement Weather Shelter beds activated for December 7, 2026.",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "fund-san-diego-fy27",
+    "title": "FY 2027 rental development NOFA issuance",
+    "type": "change",
+    "url": "https://sdhc.org/news-release/fy2027-nofa/"
+  },
+  {
+    "added": "Inclement Weather Shelter beds activated for December 8, 2026.",
+    "at": "2026-12-08T16:35:59-08:00",
+    "id": "c2784a600ed05d8d34064f02",
+    "new_docs": {},
+    "new_links": {},
+    "removed": "Inclement Weather Shelter beds activated for December 7, 2026.",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "sdhc-press",
+    "title": "Commission funding announcements",
+    "type": "change",
+    "url": "https://sdhc.org/about-us/media-center/news-releases/"
+  },
+  {
+    "added": "NOFA Application FAQ",
+    "at": "2026-12-08T16:35:59-08:00",
+    "id": "70cacd995b066e9a9f84a94e",
+    "new_docs": {
+      "https://housing.lacity.gov/wp-content/uploads/2026/12/ula_nofa_faq.pdf": "NOFA Application FAQ"
+    },
+    "new_links": {},
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "lahd-homes-for-la",
+    "title": "Homes for LA NOFA",
+    "type": "change",
+    "url": "https://housing.lacity.gov/ula/homes-for-la-nofa"
+  },
+  {
+    "added": "Meeting Materials: · Notice & Agenda (PDF)",
+    "at": "2026-12-08T16:35:59-08:00",
+    "id": "6a2929139b4684312bd343d9",
+    "new_docs": {
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/meeting-20261218-agenda-notice.pdf": "Notice & Agenda (PDF)"
+    },
+    "new_links": {},
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "hdfc-meetings",
+    "title": "Executive Committee meetings",
+    "type": "change",
+    "url": "https://www.hdfc.ca.gov/committee-meetings/"
+  },
+  {
+    "added": "Inclement Weather Shelter beds activated for December 8, 2026.",
+    "at": "2026-12-08T16:35:59-08:00",
+    "id": "567e8b3ae964f0ae198925c6",
+    "new_docs": {},
+    "new_links": {},
+    "removed": "Inclement Weather Shelter beds activated for December 7, 2026.",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "sdhc-development",
+    "title": "Available development funds",
+    "type": "change",
+    "url": "https://sdhc.org/doing-business-with-us/developers/available-funding/"
+  },
+  {
+    "added": "",
+    "at": "2026-12-08T16:35:59-08:00",
+    "id": "2b075f065a14feb16b747563",
+    "new_docs": {
+      "https://www.treasurer.ca.gov/sites/default/files/cdlac/CDLAC_December-9-2026_E-Binder.pdf": "E-Binder"
+    },
+    "new_links": {},
+    "removed": "",
+    "removed_docs": {
+      "https://www.treasurer.ca.gov/sites/default/files/cdlac/CDLAC%20December%209%2C%202026%20E-Binder.pdf": "E-Binder"
+    },
+    "removed_links": {},
+    "source": "cdlac-meetings-2026",
+    "title": "2026 meeting agendas and materials",
+    "type": "change",
+    "url": "https://www.treasurer.ca.gov/meeting/2026"
+  },
+  {
     "added": "Inclement Weather Shelter beds activated for December 7, 2026.",
     "at": "2026-12-07T19:25:52-08:00",
     "id": "b41c72dd7e500c6059d636b5",
