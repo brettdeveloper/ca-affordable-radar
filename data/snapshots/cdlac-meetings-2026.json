@@ -20,7 +20,8 @@
     "https://www.treasurer.ca.gov/sites/default/files/cdlac/CDLAC_Meeting_Notice_and_Agenda_9-1-2026.pdf": "Agenda",
     "https://www.treasurer.ca.gov/sites/default/files/cdlac/CDLAC_October-6-2026_E-Binder.pdf": "E-Binder",
     "https://www.treasurer.ca.gov/sites/default/files/cdlac/CDLAC_September-1-2026_E-Binder.pdf": "E-Binder",
-    "https://www.treasurer.ca.gov/sites/default/files/cdlac/E-Binder_June-22-2026_CDLAC.pdf": "E-Binder"
+    "https://www.treasurer.ca.gov/sites/default/files/cdlac/E-Binder_June-22-2026_CDLAC.pdf": "E-Binder",
+    "https://www.treasurer.ca.gov/sites/default/files/cdlac/Item_6-Public_Comment_Letter.pdf": "Public Comment Letter for Agenda Item 6"
   },
   "lines": [
     "California Debt Limit Allocation Committee",
@@ -57,7 +58,8 @@
     "December 9, 2026",
     "Agenda",
     "Minutes",
-    "E-Binder"
+    "E-Binder",
+    "Public Comment Letter for Agenda Item 6"
   ],
   "links": {
     "https://www.treasurer.ca.gov/cdlac": "California Debt Limit Allocation Committee",
@@ -81,7 +83,8 @@
     "https://www.treasurer.ca.gov/sites/default/files/cdlac/CDLAC_Meeting_Notice_and_Agenda_9-1-2026.pdf": "Agenda",
     "https://www.treasurer.ca.gov/sites/default/files/cdlac/CDLAC_October-6-2026_E-Binder.pdf": "E-Binder",
     "https://www.treasurer.ca.gov/sites/default/files/cdlac/CDLAC_September-1-2026_E-Binder.pdf": "E-Binder",
-    "https://www.treasurer.ca.gov/sites/default/files/cdlac/E-Binder_June-22-2026_CDLAC.pdf": "E-Binder"
+    "https://www.treasurer.ca.gov/sites/default/files/cdlac/E-Binder_June-22-2026_CDLAC.pdf": "E-Binder",
+    "https://www.treasurer.ca.gov/sites/default/files/cdlac/Item_6-Public_Comment_Letter.pdf": "Public Comment Letter for Agenda Item 6"
   },
   "title": "2026 Meeting Agendas, Schedule and Materials | State of California Office of the State Treasurer"
 }
