@@ -1,5 +1,65 @@
 [
   {
+    "added": "",
+    "at": "2026-12-10T23:02:29-08:00",
+    "id": "9fb811d1f402e82b9c532177",
+    "new_docs": {
+      "https://treasurer.ca.gov/sites/default/files/ctcac/10-6-26_CTCAC_Meeting_Minutes_FINAL.pdf": "Minutes"
+    },
+    "new_links": {},
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "ctcac-meetings-2026",
+    "title": "2026 meeting agendas and materials",
+    "type": "change",
+    "url": "https://www.treasurer.ca.gov/ctcac/meeting/2026"
+  },
+  {
+    "added": "At this time, there are no active Notices of Funding Availability (NOFAs). Please check back for future NOFAs.",
+    "at": "2026-12-10T23:02:29-08:00",
+    "id": "9bcae26bb50ff926dcd9b84a",
+    "new_docs": {},
+    "new_links": {},
+    "removed": "At this time, there are no active Notices of Funding Availability (NOFAs). Please check back for future NOFAs · For questions about the Community Development Block Grant please email community.development@sdcounty.ca.gov.",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "sd-county-nofa",
+    "title": "Housing development funding opportunities",
+    "type": "change",
+    "url": "https://www.sandiegocounty.gov/content/sdc/sdhcd/community-development/di-nofa.html"
+  },
+  {
+    "added": "NOFA Update: This funding opportunity is currently under review. Applicants should continue to submit applications in accordance with the NOFA posted below unless and until a revised version is issued.",
+    "at": "2026-12-10T23:02:29-08:00",
+    "id": "79fca242755be7f4919b8833",
+    "new_docs": {},
+    "new_links": {},
+    "removed": "No deadline: Submissions accepted year-round",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "fund-sf-commercial",
+    "title": "Vacant Commercial Spaces Funding Program",
+    "type": "change",
+    "url": "https://www.sf.gov/information--vacant-commercial-funding/"
+  },
+  {
+    "added": "EXF Round 4 Final List of Awards",
+    "at": "2026-12-10T23:02:29-08:00",
+    "id": "35520df536e73d6654d7540f",
+    "new_docs": {
+      "https://www.treasurer.ca.gov/sites/default/files/cdlac/Exempt%20Facilities%202026%20Round%204%20Final.pdf": "EXF Round 4 Final List of Awards"
+    },
+    "new_links": {},
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "cdlac-rounds",
+    "title": "2026 applications, recommendations and awards",
+    "type": "change",
+    "url": "https://www.treasurer.ca.gov/cdlac/py/2026"
+  },
+  {
     "added": "Public Comment Letter for Agenda Item 6",
     "at": "2026-12-09T20:58:44-08:00",
     "id": "fe4aa42486c7de9307bb3038",
