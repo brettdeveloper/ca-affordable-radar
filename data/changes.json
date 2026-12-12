@@ -1,5 +1,53 @@
 [
   {
+    "added": "Last Updated | December 11, 2026 at 8:48 PM (UTC+00:00) · File size: 946 KB · Last updated Dec 11, 2026",
+    "at": "2026-12-11T22:59:21-08:00",
+    "id": "320f55350adde8fdf5851200",
+    "new_docs": {},
+    "new_links": {},
+    "removed": "Last Updated | December 4, 2026 at 5:15 PM (UTC+00:00) · File size: 932 KB · Last updated Dec 4, 2026",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "hcd-land-catalog",
+    "title": "Surplus notice data catalog",
+    "type": "change",
+    "url": "https://data.ca.gov/@california-department-of-housing-and-community-development/surplus-land-act-notices-of-availability-received"
+  },
+  {
+    "added": "The List of Complete Applications and Project Self Scores is now available by clicking the button below. Note: The information in this report is based on project applicant’s self-score and have not been verified by the LAHD staff and does not indicate concurrence. All project applications are subject to review. · Read Applications · and Self Scores",
+    "at": "2026-12-11T22:59:21-08:00",
+    "id": "1a0e5f07072065645cf0ef3e",
+    "new_docs": {
+      "https://housing.lacity.gov/wp-content/uploads/2026/12/H4LA-NOFA-ROUND-2-APPLICATIONS-AND-SELF-SCORES.xlsx": "Read Applications and Self Scores"
+    },
+    "new_links": {},
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "lahd-round-2",
+    "title": "Homes for LA Round 2",
+    "type": "change",
+    "url": "https://housing.lacity.gov/round-2-nofa"
+  },
+  {
+    "added": "2026 Second Round 9% Final Approved Recommendations",
+    "at": "2026-12-11T22:59:21-08:00",
+    "id": "0722b9609283d2b6b0f1fbd5",
+    "new_docs": {
+      "https://treasurer.ca.gov/sites/default/files/ctcac/2026_R2_Final_Recommendations.pdf": "2026 Second Round 9% Final Approved Recommendations"
+    },
+    "new_links": {},
+    "removed": "2026 Second Round 9% Preliminary Recommendations",
+    "removed_docs": {
+      "https://treasurer.ca.gov/sites/default/files/ctcac/2026_R2_Preliminary_Recommendations.pdf": "2026 Second Round 9% Preliminary Recommendations"
+    },
+    "removed_links": {},
+    "source": "ctcac-rounds",
+    "title": "2026 4% and 9% applications and awards",
+    "type": "change",
+    "url": "https://www.treasurer.ca.gov/ctcac/2026/application"
+  },
+  {
     "added": "",
     "at": "2026-12-10T23:02:29-08:00",
     "id": "9fb811d1f402e82b9c532177",
