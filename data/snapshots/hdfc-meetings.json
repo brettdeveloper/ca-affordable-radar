@@ -1,6 +1,8 @@
 {
   "documents": {
-    "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/meeting-20261218-agenda-notice.pdf": "Notice & Agenda (PDF)"
+    "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/meeting-20261218-agenda-6.pdf": "Agenda Item #6 (PDF)",
+    "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/meeting-20261218-agenda-notice.pdf": "Notice & Agenda (PDF)",
+    "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/meeting-20261218-meeting-package.pdf": "Meeting Package (PDF)"
   },
   "lines": [
     "Committee Meetings",
@@ -16,6 +18,8 @@
     "Sacramento, CA 95814",
     "Meeting Materials:",
     "Notice & Agenda (PDF)",
+    "Meeting Package (PDF)",
+    "Agenda Item #6 (PDF)",
     "Upcoming Meetings",
     "No future meetings in this filter.",
     "Meeting Archive",
@@ -39,7 +43,9 @@
     "https://www.hdfc.ca.gov/committee-meetings/executive-committee/": "About the Committee",
     "https://www.hdfc.ca.gov/june-2026-committee-meeting/": "June 15, 2026",
     "https://www.hdfc.ca.gov/may-2026-committee-meeting/": "May 26, 2026",
-    "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/meeting-20261218-agenda-notice.pdf": "Notice & Agenda (PDF)"
+    "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/meeting-20261218-agenda-6.pdf": "Agenda Item #6 (PDF)",
+    "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/meeting-20261218-agenda-notice.pdf": "Notice & Agenda (PDF)",
+    "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/meeting-20261218-meeting-package.pdf": "Meeting Package (PDF)"
   },
   "title": "Committee Meetings – Housing Development and Finance Committee"
 }

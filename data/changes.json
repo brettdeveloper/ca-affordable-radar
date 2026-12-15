@@ -1,5 +1,169 @@
 [
   {
+    "added": "Meeting Package (PDF) · Agenda Item #6 (PDF)",
+    "at": "2026-12-15T03:16:46-08:00",
+    "id": "f1542f3ca4532d67f57b0bf6",
+    "new_docs": {
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/meeting-20261218-agenda-6.pdf": "Agenda Item #6 (PDF)",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/meeting-20261218-meeting-package.pdf": "Meeting Package (PDF)"
+    },
+    "new_links": {},
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "hdfc-meetings",
+    "title": "Executive Committee meetings",
+    "type": "change",
+    "url": "https://www.hdfc.ca.gov/committee-meetings/"
+  },
+  {
+    "added": "The HDFC Regulations propose a coordinated approach to affordable housing funding, including a single application, coordinated review process, aligned award timelines, and consistent standards across programs. · Final Draft Regulations · View the Final Draft HDFC regulations, to be presented to the Executive Committee for adoption on December 18, 2026. · Final Statement of Reasons · Key dates during the development of the HDFC Regulations. · Please read through these resources to help conceptual",
+    "at": "2026-12-15T03:16:46-08:00",
+    "id": "e9cb4dc880bf428bee2abf84",
+    "new_docs": {
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/ahsc-housing-allocation-program-under-hdfc-whats-changing-for-applicants.pdf": "AHSC—Housing Allocation Program Under HDFC: What’s Changing for Applicants (PDF)",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/final-statement-of-reasons.pdf": "Final Statement of Reasons",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/hdfc-application-evaluation-selection-explainer.pdf": "HDFC Application Evaluation & Selection Explainer (PDF)",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/hdfc-application-workbook-fact-sheet.pdf": "HDFC Application Workbook Fact Sheet (PDF)",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/hdfc-executive-director-memo-and-regulations-highlights.pdf": "Executive Director Memo and Regulations Highlights (PDF)",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/hdfc-final-draft-regulations-redlines.pdf": "HDFC Final Regulations Redline (PDF)",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/hdfc-final-draft-regulations.pdf": "Final Draft Regulations",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/hdfc-regional-methodology-threshold-basis-limit.xlsx": "HDFC Regional Methodology Threshold Basis Limit (XLS)",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/hdfc-round-1-list-of-eligible-hcd-multifamily-funding-programs.pdf": "HDFC Round 1 Multifamily Pipeline Projects Programs Eligibility List (PDF)",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/hdfc-round-1-projected-funding.pdf": "HDFC Round 1 Projected Funding (PDF)",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/hdfc-tiebreaker-analysis.pdf": "HDFC Tiebreaker Analysis (PDF)",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/one-door-single-application-portal-fact-sheet.pdf": "One Door-Single Application Portal Fact Sheet (PDF)"
+    },
+    "new_links": {},
+    "removed": "The HDFC regulations propose a coordinated approach to affordable housing funding, including a single application, coordinated review process, aligned award timelines, and consistent standards across programs. · Draft Regulations · View the Second Draft HDFC regulations. · Public Feedback Period Closed · The public feedback period for the second draft of HDFC regulations has closed. Thank you to everyone who submitted feedback and recommendations. · Key dates during the development of the HDFC R",
+    "removed_docs": {
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/09/hdfc-round-1-projected-funding.pdf": "HDFC Round 1 Projected Funding (PDF)",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/10/about-ahsc-ghg-reduction-methodology-and-how-to-comment-to-carb-1.pdf": "About AHSC GHG Reduction Methodology and How to Comment to CARB (PDF)",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/10/ahsc-housing-allocation-program-under-hdfc-for-applicants.pdf": "AHSC—Housing Allocation Program Under HDFC: What’s Changing for Applicants (PDF)",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/10/hdfc-application-workbook-fact-sheet.pdf": "HDFC Application Workbook Fact Sheet (PDF)",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/10/hdfc-funding-rounds-overview-and-eligibility.pdf": "HDFC Funding Rounds Overview and Eligibility (PDF)",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/10/hdfc-memo-second-draft-regulations.pdf": "HDFC Executive Director Summary Memo (PDF)",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/10/hdfc-regional-methodology-threshold-basis-limit.xlsx": "HDFC Regional Methodology Threshold Basis Limit (XLS)",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/10/hdfc-regulations-redlines.pdf": "HDFC Second Draft Regulations Redline (PDF)",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/10/hdfc-regulations.pdf": "Draft Regulations",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/10/hdfc-tiebreaker-explainer.pdf": "HDFC Tiebreaker Explainer (PDF)",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/10/one-door-single-application-portal-fact-sheet.pdf": "One Door-Single Application Portal Fact Sheet (PDF)",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/10/second-draft-regulations-highlights.pdf": "HDFC Second Draft Regulations Highlights (PDF)",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/11/hdfc-application-evaluation-selection-explainer.pdf": "HDFC Application Evaluation & Selection Explainer (PDF)",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/11/hdfc-scoring-tiebreaker-template.xlsx": "HDFC Scoring and Tie-breaker Template (XLS)",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/11/hdfc-second-draft-regulations-tribal-webinar.pdf": "HDFC Second Draft Regulations Tribal Webinar Presentation – 11/06/2026 (PDF)",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/11/second-draft-regulations-webinar-presentation.pdf": "HDFC Second Draft Regulations Webinar Presentation – 11/2/2026 (PDF)"
+    },
+    "removed_links": {},
+    "source": "hdfc-rules",
+    "title": "Regulations and adoption timeline",
+    "type": "change",
+    "url": "https://www.hdfc.ca.gov/regulations/"
+  },
+  {
+    "added": "",
+    "at": "2026-12-15T03:16:46-08:00",
+    "id": "c5778179d970c9704e475d0f",
+    "new_docs": {},
+    "new_links": {},
+    "removed": "X · Inclement Weather Shelter beds activated for December 13, 2026. · Click Here",
+    "removed_docs": {},
+    "removed_links": {
+      "https://sdhc.org/homelessness-solutions/": "Click Here"
+    },
+    "source": "sdhc-press",
+    "title": "Commission funding announcements",
+    "type": "change",
+    "url": "https://sdhc.org/about-us/media-center/news-releases/"
+  },
+  {
+    "added": "List of Complete Applications and Project Self Scores is now available by clicking the button below. Note: The information in this report is based on the project applicant’s self-score and has not been verified by the LAHD staff and does not indicate concurrence. All project applications are subject to review.",
+    "at": "2026-12-15T03:16:46-08:00",
+    "id": "b88fcdf3602be932f16cd538",
+    "new_docs": {},
+    "new_links": {},
+    "removed": "The List of Complete Applications and Project Self Scores is now available by clicking the button below. Note: The information in this report is based on project applicant’s self-score and have not been verified by the LAHD staff and does not indicate concurrence. All project applications are subject to review.",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "lahd-round-2",
+    "title": "Homes for LA Round 2",
+    "type": "change",
+    "url": "https://housing.lacity.gov/round-2-nofa"
+  },
+  {
+    "added": "Mandatory Eligibility Appointment · New nonprofit applicants and returning applicants proposing a new project must schedule an eligibility appointment by Monday, January 4, 2027. Email Housing and Community Services or call (408) 846-0290 to schedule. · Mandatory Financial Documentation Requirement · Nonprofit applicants that do not have financial statements or an audit to submit with their application must schedule an appointment with Housing and Community Services as soon as possible to allow ",
+    "at": "2026-12-15T03:16:46-08:00",
+    "id": "ac1e62baeb52ecc793409ad5",
+    "new_docs": {
+      "https://www.cityofgilroy.org/DocumentCenter/View/21300/CDBG-NOFA-Public-Hearing-Slide-Presentation": "CDBG NOFA Public Hearing Slide Presentation",
+      "https://www.cityofgilroy.org/DocumentCenter/View/21301": "CDBG NOFA Public Hearing Recorded Presentation"
+    },
+    "new_links": {},
+    "removed": "A virtual Public Hearing to obtain community input on housing and community development needs and priorities, proposed PY 2027-2028 and 2028-2029 NOFA programs and activities, and the grant application process will be held on: Wednesday, December 9, 2026, at 6:00 PM. · Public Meeting Link",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "fund-gilroy-extra1",
+    "title": "CDBG funding opportunities",
+    "type": "change",
+    "url": "https://www.cityofgilroy.org/284/Block-Grant-Funds"
+  },
+  {
+    "added": "Monday, December 14, 2026 @ 5:30 PM · Conference Room - Community Development Department · December 14, 2026 · Agenda (PDF) · December 14, 2026 · Agenda (HTML)",
+    "at": "2026-12-15T03:16:46-08:00",
+    "id": "591b778cf4d72636ff992b3e",
+    "new_docs": {
+      "https://pub-santamaria.escribemeetings.com/FileStream.ashx?DocumentId=15504": "December 14, 2026 · Agenda (PDF)"
+    },
+    "new_links": {
+      "https://pub-santamaria.escribemeetings.com/Meeting.aspx?Id=c2a4b56e-6968-4a1a-873b-f3f8e4818a46&Agenda=Agenda&lang=English": "December 14, 2026 · Agenda (HTML)"
+    },
+    "removed": "Monday, March 13, 2023 @ 5:30 PM · Shepard Hall - Santa Maria Public Library · March 13, 2023 · Agenda (PDF) · March 13, 2023 · Agenda (HTML) · March 13, 2023 · Minutes (PDF) · March 13, 2023 · Minutes (HTML)",
+    "removed_docs": {
+      "https://pub-santamaria.escribemeetings.com/FileStream.ashx?DocumentId=1350": "March 13, 2023 · Agenda (PDF)",
+      "https://pub-santamaria.escribemeetings.com/FileStream.ashx?DocumentId=1927": "March 13, 2023 · Minutes (PDF)"
+    },
+    "removed_links": {
+      "https://pub-santamaria.escribemeetings.com/Meeting.aspx?Id=0722c119-e45c-4f20-b76c-62b3500803b7&Agenda=Agenda&lang=English": "March 13, 2023 · Agenda (HTML)",
+      "https://pub-santamaria.escribemeetings.com/Meeting.aspx?Id=0722c119-e45c-4f20-b76c-62b3500803b7&Agenda=PostMinutes&lang=English": "March 13, 2023 · Minutes (HTML)"
+    },
+    "source": "santa-maria-agendas",
+    "title": "Block Grants Advisory Committee agendas and decisions",
+    "type": "change",
+    "url": "https://pub-santamaria.escribemeetings.com/meetingscalendarview.aspx?Expanded=Block+Grants+Advisory+Committee"
+  },
+  {
+    "added": "",
+    "at": "2026-12-15T03:16:46-08:00",
+    "id": "3501e7687b775dafb122d04e",
+    "new_docs": {},
+    "new_links": {},
+    "removed": "X · Inclement Weather Shelter beds activated for December 13, 2026. · Click Here",
+    "removed_docs": {},
+    "removed_links": {
+      "https://sdhc.org/homelessness-solutions/": "Click Here"
+    },
+    "source": "sdhc-development",
+    "title": "Available development funds",
+    "type": "change",
+    "url": "https://sdhc.org/doing-business-with-us/developers/available-funding/"
+  },
+  {
+    "added": "",
+    "at": "2026-12-15T03:16:46-08:00",
+    "id": "2d77d3a2a9c43afbc82ea037",
+    "new_docs": {},
+    "new_links": {},
+    "removed": "X · Inclement Weather Shelter beds activated for December 13, 2026. · Click Here",
+    "removed_docs": {},
+    "removed_links": {
+      "https://sdhc.org/homelessness-solutions/": "Click Here"
+    },
+    "source": "fund-san-diego-fy27",
+    "title": "FY 2027 rental development NOFA issuance",
+    "type": "change",
+    "url": "https://sdhc.org/news-release/fy2027-nofa/"
+  },
+  {
     "added": "X · Inclement Weather Shelter beds activated for December 13, 2026. · Click Here",
     "at": "2026-12-13T20:54:39-08:00",
     "id": "f857a6ce138f14407d399704",
