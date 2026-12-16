@@ -1,5 +1,88 @@
 [
   {
+    "added": "",
+    "at": "2026-12-16T14:07:18-08:00",
+    "id": "e9403cce7e7855d60866a08f",
+    "new_docs": {
+      "https://www.treasurer.ca.gov/sites/default/files/cdlac/CDLAC_Meeting_Minutes_10-6-2026.pdf": "Minutes",
+      "https://www.treasurer.ca.gov/sites/default/files/cdlac/CDLAC_Meeting_Minutes_8-18-2026.pdf": "Minutes",
+      "https://www.treasurer.ca.gov/sites/default/files/cdlac/CDLAC_Meeting_Minutes_9-1-2026.pdf": "Minutes"
+    },
+    "new_links": {},
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "cdlac-meetings-2026",
+    "title": "2026 meeting agendas and materials",
+    "type": "change",
+    "url": "https://www.treasurer.ca.gov/meeting/2026"
+  },
+  {
+    "added": "",
+    "at": "2026-12-16T14:07:18-08:00",
+    "id": "9cf470870221e74eee1a19e0",
+    "new_docs": {
+      "https://www.cityofsanmateo.org/DocumentCenter/View/108569/City-of-San-Mateo_CDBG_Renewal_Application_FY2027-28": "Community Development Block Grant Renewal Application",
+      "https://www.cityofsanmateo.org/DocumentCenter/View/108571/City-of-San-Mateo_PLHA_Application_FY2027-28": "Permanent Local Housing Allocation Fund (PLHA) Application"
+    },
+    "new_links": {},
+    "removed": "",
+    "removed_docs": {
+      "https://www.cityofsanmateo.org/DocumentCenter/View/108356/City-of-San-Mateo_CDBG_Renewal_Application_FY2027-28": "Community Development Block Grant Renewal Application",
+      "https://www.cityofsanmateo.org/DocumentCenter/View/108357/City-of-San-Mateo_PLHA_Application_FY2027-28": "Permanent Local Housing Allocation Fund (PLHA) Application"
+    },
+    "removed_links": {},
+    "source": "san-mateo-city",
+    "title": "Community funding and awards",
+    "type": "change",
+    "url": "https://www.cityofsanmateo.org/3765/Community-Funding-Program"
+  },
+  {
+    "added": "2027 Meeting Schedule and Application Deadlines",
+    "at": "2026-12-16T14:07:18-08:00",
+    "id": "6e5817f92ba5daf4cc99fd08",
+    "new_docs": {
+      "https://treasurer.ca.gov/sites/default/files/ctcac/2027_CTCAC_Meeting_Schedule_and_Application_Deadlines.pdf": "2027 Meeting Schedule and Application Deadlines"
+    },
+    "new_links": {},
+    "removed": "Draft 2027 Meeting Schedule and Application Deadlines",
+    "removed_docs": {
+      "https://treasurer.ca.gov/sites/default/files/ctcac/2027_CTCAC_Meeting_Schedule_and_Application_Deadlines-DRAFT.pdf": "Draft 2027 Meeting Schedule and Application Deadlines"
+    },
+    "removed_links": {},
+    "source": "ctcac-meetings",
+    "title": "Meeting agendas and calendar",
+    "type": "change",
+    "url": "https://www.treasurer.ca.gov/ctcac/meeting"
+  },
+  {
+    "added": "2027 Opportunity and Neighborhood Change Maps - Adopted December 2026 · 2027 Opportunity and Neighborhood Change Maps · 2027 CTCAC/HCD Opportunity Map and Neighborhood Change Map Memorandum · 2027 Opportunity Maps · 2027 Mapping Methodology · 2027 Statewide Summary Table · 2027 Shapefile · 2027 Neighborhood Change Maps · 2027 Mapping Methodology · 2027 Statewide Summary Table · 2027 Shapefile · 2026",
+    "at": "2026-12-16T14:07:18-08:00",
+    "id": "2f85d02861aa4d25eae24ffd",
+    "new_docs": {},
+    "new_links": {
+      "https://treasurer.ca.gov/ctcac/opportunity/2026": "2026"
+    },
+    "removed": "2027 Opportunity and Neighborhood Change Maps - Draft · Draft 2027 Opportunity and Neighborhood Change Maps · Final 2027 CTCAC/HCD Opportunity Map and Neighborhood Change Map Memorandum · Draft 2027 Opportunity Maps · Draft 2027 Mapping Methodology · Draft 2027 Statewide Summary Table · Draft 2027 Shapefile · Draft 2027 Neighborhood Change Maps · Draft 2027 Mapping Methodology · Draft 2027 Statewide Summary Table · Draft 2027 Shapefile · 2026 Opportunity and Neighborhood Change Maps - Adopted De",
+    "removed_docs": {
+      "https://www.treasurer.ca.gov/sites/default/files/2025-11/2026-NCM-FAQ.pdf": "Frequently Asked Questions",
+      "https://www.treasurer.ca.gov/sites/default/files/2025-11/2026-OM-FAQ.pdf": "Frequently Asked Questions",
+      "https://www.treasurer.ca.gov/sites/default/files/2025-11/CTCAC-HCD-2026-Opportunity-Map-Memo-10-20-25.pdf": "Summary of Map Updates",
+      "https://www.treasurer.ca.gov/sites/default/files/2025-11/CTCAC-HCD.pdf": "Memorandum and Response to Comments",
+      "https://www.treasurer.ca.gov/sites/default/files/2025-11/Draft-2026-NCM-Methodology.pdf": "2026 Mapping Methodology",
+      "https://www.treasurer.ca.gov/sites/default/files/2025-11/Draft-2026-OM-Methodology.pdf": "2026 Mapping Methodology",
+      "https://www.treasurer.ca.gov/sites/default/files/2025-11/final-neighborhood-change-map-statewide-summary-table.xlsx": "2026 Statewide Summary Table",
+      "https://www.treasurer.ca.gov/sites/default/files/2025-11/neighborhood-change-map-shapefile.zip": "2026 Shapefile",
+      "https://www.treasurer.ca.gov/sites/default/files/2025-11/shapefile.zip": "2026 Shapefile",
+      "https://www.treasurer.ca.gov/sites/default/files/2025-11/summary_file.zip": "2026 Statewide Summary Table"
+    },
+    "removed_links": {},
+    "source": "ctcac-opportunity-map",
+    "title": "Opportunity and Neighborhood Change maps",
+    "type": "change",
+    "url": "https://www.treasurer.ca.gov/ctcac/opportunity"
+  },
+  {
     "added": "Meeting Package (PDF) · Agenda Item #6 (PDF)",
     "at": "2026-12-15T03:16:46-08:00",
     "id": "f1542f3ca4532d67f57b0bf6",
