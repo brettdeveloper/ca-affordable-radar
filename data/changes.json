@@ -1,5 +1,39 @@
 [
   {
+    "added": "HDFC Scoring Tiebreaker Template (XLS)",
+    "at": "2026-12-17T10:53:25-08:00",
+    "id": "91f68225e405764ecdc0ab60",
+    "new_docs": {
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/11/hdfc-scoring-tiebreaker-template.xlsx": "HDFC Scoring Tiebreaker Template (XLS)"
+    },
+    "new_links": {},
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "hdfc-rules",
+    "title": "Regulations and adoption timeline",
+    "type": "change",
+    "url": "https://www.hdfc.ca.gov/regulations/"
+  },
+  {
+    "added": "",
+    "at": "2026-12-17T10:53:25-08:00",
+    "id": "2a5cc81246cca28b6cc1b8c7",
+    "new_docs": {},
+    "new_links": {
+      "https://www.treasurer.ca.gov/ctcac/2027/application": "Learn More"
+    },
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {
+      "https://www.treasurer.ca.gov/ctcac/2026/application": "Learn More"
+    },
+    "source": "ctcac-program-index",
+    "title": "Current application-year link",
+    "type": "change",
+    "url": "https://www.treasurer.ca.gov/ctcac"
+  },
+  {
     "added": "",
     "at": "2026-12-16T14:07:18-08:00",
     "id": "e9403cce7e7855d60866a08f",

@@ -1215,3 +1215,10 @@
     on physical page 2 asks about proposed PBV activity. A blank box is not a negative finding. The collector detects
     file revisions, including changes to a checkbox.
   category: Project-based vouchers
+
+- id: ctcac-annual-2027
+  agency: CTCAC
+  category: Applications and awards
+  name: 2027 application and award lists
+  url: https://www.treasurer.ca.gov/ctcac/2027/application
+  notes: Current-year link verified on Current application-year link.
