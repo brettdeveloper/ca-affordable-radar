@@ -1,5 +1,79 @@
 [
   {
+    "added": "",
+    "agency": "Novato",
+    "at": "2026-12-18T10:42:18-08:00",
+    "case": "SLA0003266",
+    "county": "Marin",
+    "id": "d8ea59475547eb0f0a7416a6",
+    "notice_date": "2026-12-09",
+    "source": "hcd-surplus",
+    "title": "1523 Novato Blvd",
+    "type": "land",
+    "url": "https://publish.data.ca.gov/datastore/dump/bb81599a-e130-48aa-a6e3-bbcce9392d4f?format=csv&filters=%7B%22Parent+Case%22%3A%22SLA0003266%22%7D"
+  },
+  {
+    "added": "If you need assistance, please contact HDFC’s Executive Committee Administrator no later than five calendar days before the meeting: · Email: BoardSupport@CalHFA.ca.gov",
+    "at": "2026-12-18T10:42:18-08:00",
+    "id": "cdb410ae12da29abc7bd54f7",
+    "new_docs": {},
+    "new_links": {},
+    "removed": "If you need assistance, including accessibility accommodations, please contact HDFC’s Executive Committee Administrator no later than five calendar days before the meeting: · Courtney Pond · Email: info@hdfc.ca.gov · Phone: 916.206.3127",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "hdfc-meetings",
+    "title": "Executive Committee meetings",
+    "type": "change",
+    "url": "https://www.hdfc.ca.gov/committee-meetings/"
+  },
+  {
+    "added": "Final Draft Regulations (PDF) · View the updated Final Draft HDFC regulations, as of December 17, 2026, to be presented to the Executive Committee for adoption on December 18, 2026. · Final Statement of Reasons (PDF) · The Final Statement of Reasons (FSOR) Addendum-Technical Update (PDF) as of December 17, 2026. This update reflects technical updates and clarifications to improve the document. These updates do not constitute substantive changes to the final draft regulations. · HDFC Final Regula",
+    "at": "2026-12-18T10:42:18-08:00",
+    "id": "54d923b58435f9f5e7161aa1",
+    "new_docs": {
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/fsor-addendum-technical-update.pdf": "Final Statement of Reasons (FSOR) Addendum-Technical Update (PDF)",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/hdfc-final-regulations.pdf": "Final Draft Regulations (PDF)",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/hdfc-regulations-third-draft-redlines-12-17-2026.pdf": "HDFC Final Regulations Redline – 2nd Draft to 12/17/2026 version (PDF)"
+    },
+    "new_links": {},
+    "removed": "Final Draft Regulations · View the Final Draft HDFC regulations, to be presented to the Executive Committee for adoption on December 18, 2026. · Final Statement of Reasons · HDFC Final Regulations Redline (PDF) · One Door-Single Application Portal Fact Sheet (PDF)",
+    "removed_docs": {
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/hdfc-final-draft-regulations.pdf": "Final Draft Regulations"
+    },
+    "removed_links": {},
+    "source": "hdfc-rules",
+    "title": "Regulations and adoption timeline",
+    "type": "change",
+    "url": "https://www.hdfc.ca.gov/regulations/"
+  },
+  {
+    "added": "",
+    "agency": "San Diego County",
+    "at": "2026-12-18T10:42:18-08:00",
+    "case": "SLA0003252",
+    "county": "San Diego",
+    "id": "473c6843755f392c530fb71f",
+    "notice_date": "2026-12-02",
+    "source": "hcd-surplus",
+    "title": "9200 Magnolia Avenue, Santee",
+    "type": "land",
+    "url": "https://publish.data.ca.gov/datastore/dump/bb81599a-e130-48aa-a6e3-bbcce9392d4f?format=csv&filters=%7B%22Parent+Case%22%3A%22SLA0003252%22%7D"
+  },
+  {
+    "added": "Last Updated | December 18, 2026 at 5:17 PM (UTC+00:00) · File size: 957 KB · Last updated Dec 18, 2026",
+    "at": "2026-12-18T10:42:18-08:00",
+    "id": "0131cee98c79a650747b64cf",
+    "new_docs": {},
+    "new_links": {},
+    "removed": "Last Updated | December 11, 2026 at 8:48 PM (UTC+00:00) · File size: 946 KB · Last updated Dec 11, 2026",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "hcd-land-catalog",
+    "title": "Surplus notice data catalog",
+    "type": "change",
+    "url": "https://data.ca.gov/@california-department-of-housing-and-community-development/surplus-land-act-notices-of-availability-received"
+  },
+  {
     "added": "HDFC Scoring Tiebreaker Template (XLS)",
     "at": "2026-12-17T10:53:25-08:00",
     "id": "91f68225e405764ecdc0ab60",

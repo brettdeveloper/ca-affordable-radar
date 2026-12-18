@@ -1,6 +1,6 @@
 {
-  "latest_statewide": "2026-12-07",
-  "raw_rows": 3188,
+  "latest_statewide": "2026-12-10",
+  "raw_rows": 3219,
   "rows": [
     {
       "acreage": "4.84 AC",
@@ -1465,6 +1465,23 @@
       "url": ""
     },
     {
+      "acreage": "all APNs combined are approx. 28 acres,",
+      "address": "south of 6200 Ave Encinas",
+      "agency": "EWA",
+      "apn": "214-035-01",
+      "case": "SLA0003154",
+      "city": "Carlsbad",
+      "county": "San Diego",
+      "county_method": "site city",
+      "due_date": "2026-12-31",
+      "latitude": "",
+      "longitude": "",
+      "notice_date": "2026-11-02",
+      "site": "south of 6200 Ave Encinas, Carlsbad",
+      "status": "Active",
+      "url": ""
+    },
+    {
       "acreage": "all APNs are approx. 28 acres in size, i",
       "address": "South of 6200 Ave Encinas",
       "agency": "EWA",
@@ -1499,23 +1516,6 @@
       "url": ""
     },
     {
-      "acreage": "all APNs combined are approx. 28 acres,",
-      "address": "south of 6200 Ave Encinas",
-      "agency": "EWA",
-      "apn": "214-035-01",
-      "case": "SLA0003154",
-      "city": "Carlsbad",
-      "county": "San Diego",
-      "county_method": "site city",
-      "due_date": "2026-12-31",
-      "latitude": "",
-      "longitude": "",
-      "notice_date": "2026-11-02",
-      "site": "south of 6200 Ave Encinas, Carlsbad",
-      "status": "Active",
-      "url": ""
-    },
-    {
       "acreage": "0.726",
       "address": "11381 West Chalon Road",
       "agency": "Los Angeles",
@@ -1529,6 +1529,40 @@
       "longitude": "-118.462681900193",
       "notice_date": "2026-11-12",
       "site": "11381 West Chalon Road, los angeles",
+      "status": "Active",
+      "url": ""
+    },
+    {
+      "acreage": "12 +/-",
+      "address": "9200 Magnolia Avenue",
+      "agency": "San Diego County",
+      "apn": "381-050-81",
+      "case": "SLA0003252",
+      "city": "Santee",
+      "county": "San Diego",
+      "county_method": "site coordinates",
+      "due_date": "2027-01-30",
+      "latitude": "32.842540619964",
+      "longitude": "-116.969236401751",
+      "notice_date": "2026-12-02",
+      "site": "9200 Magnolia Avenue, Santee",
+      "status": "Active",
+      "url": ""
+    },
+    {
+      "acreage": ".79",
+      "address": "1523 Novato Blvd",
+      "agency": "Novato",
+      "apn": "140-291-29",
+      "case": "SLA0003266",
+      "city": "Novato",
+      "county": "Marin",
+      "county_method": "site coordinates",
+      "due_date": "2027-02-06",
+      "latitude": "38.096687699713",
+      "longitude": "-122.569593564872",
+      "notice_date": "2026-12-09",
+      "site": "1523 Novato Blvd",
       "status": "Active",
       "url": ""
     },
