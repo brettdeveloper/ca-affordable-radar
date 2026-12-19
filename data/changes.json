@@ -1,5 +1,55 @@
 [
   {
+    "added": "No upcoming meeting found.",
+    "at": "2026-12-19T10:10:55-08:00",
+    "id": "9966826745eda3388472d014",
+    "new_docs": {},
+    "new_links": {
+      "https://www.hdfc.ca.gov/committee-meeting-december-18-2026/": "December 18, 2026"
+    },
+    "removed": "Next Meeting · 10:00 a.m. · California Bank and Trust · 520 Capitol Mall · Lower–Level Conference Room · Sacramento, CA 95814 · Meeting Materials: · Notice & Agenda (PDF) · Meeting Package (PDF) · Agenda Item #6 (PDF)",
+    "removed_docs": {
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/meeting-20261218-agenda-6.pdf": "Agenda Item #6 (PDF)",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/meeting-20261218-agenda-notice.pdf": "Notice & Agenda (PDF)",
+      "https://www.hdfc.ca.gov/wp-content/uploads/2026/12/meeting-20261218-meeting-package.pdf": "Meeting Package (PDF)"
+    },
+    "removed_links": {},
+    "source": "hdfc-meetings",
+    "title": "Executive Committee meetings",
+    "type": "change",
+    "url": "https://www.hdfc.ca.gov/committee-meetings/"
+  },
+  {
+    "added": "012/18/2026 - Beginning in 2027, developers interested in applying for the Mixed-Income Program will do so through the One Door portal at the Housing Development and Finance Committee website. Term sheets and additional resources can still be found below. · The CalHFA Mixed-Income Program (MIP) provides long-term subordinate financing for new construction affordable multifamily developments throughout California that provide housing with units restricted at all income levels between 30% and 120%",
+    "at": "2026-12-19T10:10:55-08:00",
+    "id": "66e210eb30f9763fcdfdf0d4",
+    "new_docs": {},
+    "new_links": {
+      "https://www.hdfc.ca.gov/one-door/": "One Door portal"
+    },
+    "removed": "The CalHFA Mixed-Income Program (MIP) provides long-term subordinate financing for new construction affordable multifamily developments throughout California that provide housing with units restricted at all income levels between 30% and 120% of the Area Median Income of the county in which the development will be located. The program was created with an annual appropriation of funds to CalHFA under 2017's Senate Bill 2 (SB2), the Building Homes and Jobs Act. CalHFA receives 15% of the Building ",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "calhfa-mip",
+    "title": "Mixed-Income Program",
+    "type": "change",
+    "url": "https://www.calhfa.ca.gov/multifamily/mixedincome/index.htm"
+  },
+  {
+    "added": "Process & Requirements - 2026 · Application - 2026",
+    "at": "2026-12-19T10:10:55-08:00",
+    "id": "5913348ad49089392bd01c62",
+    "new_docs": {},
+    "new_links": {},
+    "removed": "Process & Requirements · Application",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "calhfa-mip-forms",
+    "title": "MIP application and documents",
+    "type": "change",
+    "url": "https://www.calhfa.ca.gov/multifamily/mixedincome/forms/index.htm"
+  },
+  {
     "added": "",
     "agency": "Novato",
     "at": "2026-12-18T10:42:18-08:00",
