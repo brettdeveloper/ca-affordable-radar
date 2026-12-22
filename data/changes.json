@@ -1,5 +1,83 @@
 [
   {
+    "added": "X · Inclement Weather Shelter beds activated for December 22, 2026. · Click Here",
+    "at": "2026-12-22T12:18:08-08:00",
+    "id": "e0ea7f633b0b93dc3dd5ad34",
+    "new_docs": {},
+    "new_links": {
+      "https://sdhc.org/homelessness-solutions/": "Click Here"
+    },
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "sdhc-development",
+    "title": "Available development funds",
+    "type": "change",
+    "url": "https://sdhc.org/doing-business-with-us/developers/available-funding/"
+  },
+  {
+    "added": "The Santa Cruz County Board of Supervisors has scheduled a public hearing for January 26, 2027, … has scheduled a public hearing for January 26, 2027, at 9:00am or thereafter, in the Board of Supervisors Chambers, 701 Ocean Street, Room 525, Santa Cruz, CA 95060, regarding a public hearing to consider the adoption of fire",
+    "at": "2026-12-22T12:18:08-08:00",
+    "id": "de331c20cb1cf9fab8eca477",
+    "new_docs": {},
+    "new_links": {},
+    "removed": "A public hearing will be held 1/26/27 to consider the adoption of fire impacts, a new County Code Chapter 15.15 to establish the fees, and adoption of a resolution that would establish the fees for the Central Fire District.",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "santa-cruz-county",
+    "title": "Housing announcements",
+    "type": "change",
+    "url": "https://cdi.santacruzcountyca.gov/Planning/Housing.aspx"
+  },
+  {
+    "added": "X · Inclement Weather Shelter beds activated for December 22, 2026. · Click Here",
+    "at": "2026-12-22T12:18:08-08:00",
+    "id": "89445af26729732a2135b21b",
+    "new_docs": {},
+    "new_links": {
+      "https://sdhc.org/homelessness-solutions/": "Click Here"
+    },
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "fund-san-diego-fy27",
+    "title": "FY 2027 rental development NOFA issuance",
+    "type": "change",
+    "url": "https://sdhc.org/news-release/fy2027-nofa/"
+  },
+  {
+    "added": "﻿ · Join the Mission: Better Lives. Better Neighborhoods. · NOFA 33 Applications Submitted",
+    "at": "2026-12-22T12:18:08-08:00",
+    "id": "3a67719dbd42a0f0ae5eb08b",
+    "new_docs": {
+      "https://www.lacda.org/docs/librariesprovider25/advocacy/nofa-33-applications-submitted.pdf?sfvrsn=36d4ba80_1": "NOFA 33 Applications Submitted"
+    },
+    "new_links": {},
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "lacda-multifamily",
+    "title": "Multifamily rental housing NOFA",
+    "type": "change",
+    "url": "https://www.lacda.org/affordable-housing/multifamily-rental-housing-nofa"
+  },
+  {
+    "added": "X · Inclement Weather Shelter beds activated for December 22, 2026. · Click Here",
+    "at": "2026-12-22T12:18:08-08:00",
+    "id": "232d6d8dbbaf135cd1dbcd16",
+    "new_docs": {},
+    "new_links": {
+      "https://sdhc.org/homelessness-solutions/": "Click Here"
+    },
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "sdhc-press",
+    "title": "Commission funding announcements",
+    "type": "change",
+    "url": "https://sdhc.org/about-us/media-center/news-releases/"
+  },
+  {
     "added": "Proposed Fire Impact Fee adoption · A public hearing will be held 1/26/27 to consider the adoption of fire impacts, a new County Code Chapter 15.15 to establish the fees, and adoption of a resolution that would establish the fees for the Central Fire District. · Proposed Fire Impact Fee adoption",
     "at": "2026-12-21T13:58:43-08:00",
     "id": "eba6683b3fbf6b813d5af2c3",
