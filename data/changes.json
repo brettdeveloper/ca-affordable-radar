@@ -1,5 +1,77 @@
 [
   {
+    "added": "Inclement Weather Shelter beds activated for December 23, 2026.",
+    "at": "2026-12-23T11:51:15-08:00",
+    "id": "f333ddda012d9959e215ce15",
+    "new_docs": {},
+    "new_links": {},
+    "removed": "Inclement Weather Shelter beds activated for December 22, 2026.",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "sdhc-press",
+    "title": "Commission funding announcements",
+    "type": "change",
+    "url": "https://sdhc.org/about-us/media-center/news-releases/"
+  },
+  {
+    "added": "QRRP Round 3 Final List of Awards",
+    "at": "2026-12-23T11:51:15-08:00",
+    "id": "7639551c25aea43dc46a0df2",
+    "new_docs": {
+      "https://www.treasurer.ca.gov/sites/default/files/cdlac/2026%20Round%203%20Final%20List%20of%20Awards.pdf": "QRRP Round 3 Final List of Awards"
+    },
+    "new_links": {},
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "cdlac-rounds",
+    "title": "2026 applications, recommendations and awards",
+    "type": "change",
+    "url": "https://www.treasurer.ca.gov/cdlac/py/2026"
+  },
+  {
+    "added": "Inclement Weather Shelter beds activated for December 23, 2026.",
+    "at": "2026-12-23T11:51:15-08:00",
+    "id": "5bad864bb40ac9cff3054e65",
+    "new_docs": {},
+    "new_links": {},
+    "removed": "Inclement Weather Shelter beds activated for December 22, 2026.",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "fund-san-diego-fy27",
+    "title": "FY 2027 rental development NOFA issuance",
+    "type": "change",
+    "url": "https://sdhc.org/news-release/fy2027-nofa/"
+  },
+  {
+    "added": "Inclement Weather Shelter beds activated for December 23, 2026.",
+    "at": "2026-12-23T11:51:15-08:00",
+    "id": "55af10b153e101fa83b316a5",
+    "new_docs": {},
+    "new_links": {},
+    "removed": "Inclement Weather Shelter beds activated for December 22, 2026.",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "sdhc-development",
+    "title": "Available development funds",
+    "type": "change",
+    "url": "https://sdhc.org/doing-business-with-us/developers/available-funding/"
+  },
+  {
+    "added": "Search When autocomplete results are available use up and down arrows to review and enter to select.",
+    "at": "2026-12-23T11:51:15-08:00",
+    "id": "444ba81b5da69a4421abaf23",
+    "new_docs": {},
+    "new_links": {},
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "lacda-multifamily",
+    "title": "Multifamily rental housing NOFA",
+    "type": "change",
+    "url": "https://www.lacda.org/affordable-housing/multifamily-rental-housing-nofa"
+  },
+  {
     "added": "X · Inclement Weather Shelter beds activated for December 22, 2026. · Click Here",
     "at": "2026-12-22T12:18:08-08:00",
     "id": "e0ea7f633b0b93dc3dd5ad34",
