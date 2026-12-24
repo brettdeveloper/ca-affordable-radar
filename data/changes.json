@@ -1,5 +1,131 @@
 [
   {
+    "added": "",
+    "at": "2026-12-24T11:52:06-08:00",
+    "id": "fd86c67fc1dd11a73793b8a2",
+    "new_docs": {},
+    "new_links": {
+      "https://www.cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/FeesPayments/FeeNexusStudies.aspx": "Proposed Fire Impact Fee adoption"
+    },
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {
+      "https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/FeesPayments/FeeNexusStudies.aspx": "Proposed Fire Impact Fee adoption"
+    },
+    "source": "santa-cruz-county",
+    "title": "Housing announcements",
+    "type": "change",
+    "url": "https://cdi.santacruzcountyca.gov/Planning/Housing.aspx"
+  },
+  {
+    "added": "Inclement Weather Shelter beds activated for December 24, 2026.",
+    "at": "2026-12-24T11:52:06-08:00",
+    "id": "cdd16ada56b88db054f48d84",
+    "new_docs": {},
+    "new_links": {},
+    "removed": "Inclement Weather Shelter beds activated for December 23, 2026.",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "fund-san-diego-fy27",
+    "title": "FY 2027 rental development NOFA issuance",
+    "type": "change",
+    "url": "https://sdhc.org/news-release/fy2027-nofa/"
+  },
+  {
+    "added": "",
+    "at": "2026-12-24T11:52:06-08:00",
+    "id": "a6ccf0349291b5532b78be14",
+    "new_docs": {},
+    "new_links": {},
+    "removed": "Search When autocomplete results are available use up and down arrows to review and enter to select.",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "lacda-multifamily",
+    "title": "Multifamily rental housing NOFA",
+    "type": "change",
+    "url": "https://www.lacda.org/affordable-housing/multifamily-rental-housing-nofa"
+  },
+  {
+    "added": "Inclement Weather Shelter beds activated for December 24, 2026.",
+    "at": "2026-12-24T11:52:06-08:00",
+    "id": "7ab99d1429688f0c1d88947c",
+    "new_docs": {},
+    "new_links": {},
+    "removed": "Inclement Weather Shelter beds activated for December 23, 2026.",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "sdhc-development",
+    "title": "Available development funds",
+    "type": "change",
+    "url": "https://sdhc.org/doing-business-with-us/developers/available-funding/"
+  },
+  {
+    "added": "Inclement Weather Shelter beds activated for December 24, 2026.",
+    "at": "2026-12-24T11:52:06-08:00",
+    "id": "4cfcfbc1681879d22337dfaa",
+    "new_docs": {},
+    "new_links": {},
+    "removed": "Inclement Weather Shelter beds activated for December 23, 2026.",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "sdhc-press",
+    "title": "Commission funding announcements",
+    "type": "change",
+    "url": "https://sdhc.org/about-us/media-center/news-releases/"
+  },
+  {
+    "added": "Final Award List",
+    "at": "2026-12-24T11:52:06-08:00",
+    "id": "38d9ad008d6fb57fbde4b7fd",
+    "new_docs": {
+      "https://www.treasurer.ca.gov/sites/default/files/cdlac/2026%20Round%203%20Final%20List%20of%20Awards.pdf": "Final Award List"
+    },
+    "new_links": {},
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "ctcac-rounds",
+    "title": "2026 4% and 9% applications and awards",
+    "type": "change",
+    "url": "https://www.treasurer.ca.gov/ctcac/2026/application"
+  },
+  {
+    "added": "",
+    "at": "2026-12-24T11:52:06-08:00",
+    "id": "1b9fa8f107f0677d51feeb2e",
+    "new_docs": {
+      "https://www.treasurer.ca.gov/sites/default/files/2026-12/CDLAC_E-Binder_January-13-2026.pdf": "E-Binder"
+    },
+    "new_links": {},
+    "removed": "",
+    "removed_docs": {
+      "https://www.treasurer.ca.gov/sites/default/files/2026-01/Binder.pdf": "E-Binder"
+    },
+    "removed_links": {},
+    "source": "cdlac-meetings-2026",
+    "title": "2026 meeting agendas and materials",
+    "type": "change",
+    "url": "https://www.treasurer.ca.gov/meeting/2026"
+  },
+  {
+    "added": "",
+    "at": "2026-12-24T11:52:06-08:00",
+    "id": "0758c3473679dbdda922122a",
+    "new_docs": {
+      "https://www.treasurer.ca.gov/sites/default/files/2026-12/Final_Proposed_Reg_Changes_2025-R3.pdf": "Memorandum and Proposed Regulations with Final Statement of Reasons (December 4, 2025)"
+    },
+    "new_links": {},
+    "removed": "",
+    "removed_docs": {
+      "https://www.treasurer.ca.gov/sites/default/files/2026-03/final-proposed-regulation-changes-with-response-to-comments.pdf": "Memorandum and Proposed Regulations with Final Statement of Reasons (December 4, 2025)"
+    },
+    "removed_links": {},
+    "source": "cdlac-rules",
+    "title": "Adopted and proposed regulations",
+    "type": "change",
+    "url": "https://www.treasurer.ca.gov/cdlac/regulations"
+  },
+  {
     "added": "Inclement Weather Shelter beds activated for December 23, 2026.",
     "at": "2026-12-23T11:51:15-08:00",
     "id": "f333ddda012d9959e215ce15",
