@@ -1,6 +1,22 @@
 [
   {
     "added": "",
+    "at": "2026-12-26T10:42:03-08:00",
+    "id": "a9a91ec2e0870e3b68d1cbe4",
+    "new_docs": {},
+    "new_links": {},
+    "removed": "X · Inclement Weather Shelter beds activated for December 25, 2026. · Click Here",
+    "removed_docs": {},
+    "removed_links": {
+      "https://sdhc.org/homelessness-solutions/": "Click Here"
+    },
+    "source": "sdhc-development",
+    "title": "Available development funds",
+    "type": "change",
+    "url": "https://sdhc.org/doing-business-with-us/developers/available-funding/"
+  },
+  {
+    "added": "",
     "at": "2026-12-25T11:38:53-08:00",
     "id": "f3b9a43da54a4c0e38c7841a",
     "new_docs": {},
