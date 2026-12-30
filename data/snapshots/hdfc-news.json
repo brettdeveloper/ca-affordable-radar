@@ -3,6 +3,9 @@
   "lines": [
     "Newsroom",
     "The latest announcements, updates, and news articles.",
+    "December 2026",
+    "California Launches New Housing Finance System",
+    "December 30, 2026 | News Article",
     "November 2026",
     "Registration Now Open for California’s New Multifamily Affordable Housing Funding Portal",
     "November 16, 2026 | News Article",
@@ -19,6 +22,7 @@
     "July 1, 2026 | News Article"
   ],
   "links": {
+    "https://www.hdfc.ca.gov/news/california-launches-new-housing-finance-system/": "California Launches New Housing Finance System",
     "https://www.hdfc.ca.gov/news/hdfc-first-draft-regulations-public-feedback-now-open/": "HDFC First Draft Regulations: Public Feedback Now Open",
     "https://www.hdfc.ca.gov/news/hdfc-second-draft-regulations-21-day-public-comment-period-now-open/": "HDFC Second Draft Regulations: 21-Day Public Comment Period Now Open",
     "https://www.hdfc.ca.gov/news/hdfcs-new-executive-director/": "Governor Newsom Appoints Jonathan Klein as Executive Director of HDFC",
