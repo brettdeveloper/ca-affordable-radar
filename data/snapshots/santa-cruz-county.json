@@ -41,9 +41,9 @@
     "Explore Permit Services",
     "Learn more about types of Building permits, processing times, and more, so that you can develop a realistic timeline for your project.",
     "Explore Permit Services",
-    "Check your Building Permit Application Status and Permit History",
-    "Now the Building Permit Application Status page has been expanded to increase transparency and includes the \"Reviewer's Name\" and \"Review due date.\" Access your building permit status information here.",
-    "Check your Building Permit Application Status and Permit History",
+    "Get involved",
+    "Volunteer or attend public meetings, events, etc to get involved in the conversation!",
+    "Get involved",
     "View MoreSubscribe to News"
   ],
   "links": {
@@ -64,9 +64,9 @@
     "https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/ApplyforaBuildingPermit/PrepareYourApplicationPackage.aspx": "Prepare Your Application Package",
     "https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/ApplyforaBuildingPermit/ResidentialPermits/CaminoIntroductionPage.aspx": "Expanded Camino Online Guides",
     "https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/FeesPayments/FeeNexusStudies.aspx": "Proposed Fire Impact Fee adoption",
+    "https://cdi.santacruzcountyca.gov/UPC/GetInvolved.aspx": "Get involved",
     "https://www.hcd.ca.gov/grants-and-funding/income-limits/state-and-federal-income-rent-and-loan-value-limits": "State Income Limits",
-    "https://www.santacruzcountyca.gov/VisionSantaCruz/CommunityResults/PermitCenter.aspx": "Explore Permit Services",
-    "https://www2.santacruzcountyca.gov/PlanningapplicationStatus/": "Check your Building Permit Application Status and Permit History"
+    "https://www.santacruzcountyca.gov/VisionSantaCruz/CommunityResults/PermitCenter.aspx": "Explore Permit Services"
   },
   "title": "Housing"
 }

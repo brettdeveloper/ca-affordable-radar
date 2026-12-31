@@ -1,6 +1,7 @@
 {
   "documents": {
-    "https://treasurer.ca.gov/sites/default/files/ctcac/2027_CTCAC_Meeting_Schedule_and_Application_Deadlines.pdf": "2027 Meeting Schedule and Application Deadlines"
+    "https://treasurer.ca.gov/sites/default/files/ctcac/2027_CTCAC_Meeting_Schedule_and_Application_Deadlines.pdf": "2027 Meeting Schedule and Application Deadlines",
+    "https://treasurer.ca.gov/sites/default/files/ctcac/CTCAC_Agenda_1-13-27.pdf": "Agenda"
   },
   "lines": [
     "California Tax Credit Allocation Committee",
@@ -35,6 +36,7 @@
   ],
   "links": {
     "https://treasurer.ca.gov/sites/default/files/ctcac/2027_CTCAC_Meeting_Schedule_and_Application_Deadlines.pdf": "2027 Meeting Schedule and Application Deadlines",
+    "https://treasurer.ca.gov/sites/default/files/ctcac/CTCAC_Agenda_1-13-27.pdf": "Agenda",
     "https://www.treasurer.ca.gov/ctcac": "California Tax Credit Allocation Committee",
     "https://www.treasurer.ca.gov/ctcac/contacts": "Mail - STO",
     "https://www.treasurer.ca.gov/ctcac/sign-up": "Contacts"

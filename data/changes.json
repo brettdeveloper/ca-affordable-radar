@@ -1,5 +1,103 @@
 [
   {
+    "added": "Get involved · Volunteer or attend public meetings, events, etc to get involved in the conversation! · Get involved",
+    "at": "2026-12-31T12:49:18-08:00",
+    "id": "bb8701735ad8effc7a32e349",
+    "new_docs": {},
+    "new_links": {
+      "https://cdi.santacruzcountyca.gov/UPC/GetInvolved.aspx": "Get involved"
+    },
+    "removed": "Check your Building Permit Application Status and Permit History · Now the Building Permit Application Status page has been expanded to increase transparency and includes the \"Reviewer's Name\" and \"Review due date.\" Access your building permit status information here. · Check your Building Permit Application Status and Permit History",
+    "removed_docs": {},
+    "removed_links": {
+      "https://www2.santacruzcountyca.gov/PlanningapplicationStatus/": "Check your Building Permit Application Status and Permit History"
+    },
+    "source": "santa-cruz-county",
+    "title": "Housing announcements",
+    "type": "change",
+    "url": "https://cdi.santacruzcountyca.gov/Planning/Housing.aspx"
+  },
+  {
+    "added": "X · Inclement Weather Shelter beds activated for December 31, 2026 and January 1, 2027. · Click Here",
+    "at": "2026-12-31T12:49:18-08:00",
+    "id": "a8cc20fc931c638daf2f48c4",
+    "new_docs": {},
+    "new_links": {
+      "https://sdhc.org/homelessness-solutions/": "Click Here"
+    },
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "fund-san-diego-fy27",
+    "title": "FY 2027 rental development NOFA issuance",
+    "type": "change",
+    "url": "https://sdhc.org/news-release/fy2027-nofa/"
+  },
+  {
+    "added": "X · Inclement Weather Shelter beds activated for December 31, 2026 and January 1, 2027. · Click Here",
+    "at": "2026-12-31T12:49:18-08:00",
+    "id": "90df2d15d0a834facd3791d5",
+    "new_docs": {},
+    "new_links": {
+      "https://sdhc.org/homelessness-solutions/": "Click Here"
+    },
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "sdhc-development",
+    "title": "Available development funds",
+    "type": "change",
+    "url": "https://sdhc.org/doing-business-with-us/developers/available-funding/"
+  },
+  {
+    "added": "",
+    "at": "2026-12-31T12:49:18-08:00",
+    "id": "43310ac18729afdf9c4b394a",
+    "new_docs": {
+      "https://treasurer.ca.gov/sites/default/files/ctcac/CTCAC_Agenda_1-13-27.pdf": "Agenda"
+    },
+    "new_links": {},
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "ctcac-meetings",
+    "title": "Meeting agendas and calendar",
+    "type": "change",
+    "url": "https://www.treasurer.ca.gov/ctcac/meeting"
+  },
+  {
+    "added": "X · Inclement Weather Shelter beds activated for December 31, 2026 and January 1, 2027. · Click Here",
+    "at": "2026-12-31T12:49:18-08:00",
+    "id": "2d636c4541d54140a577fdd6",
+    "new_docs": {},
+    "new_links": {
+      "https://sdhc.org/homelessness-solutions/": "Click Here"
+    },
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "sdhc-press",
+    "title": "Commission funding announcements",
+    "type": "change",
+    "url": "https://sdhc.org/about-us/media-center/news-releases/"
+  },
+  {
+    "added": "",
+    "at": "2026-12-31T12:49:18-08:00",
+    "id": "1dc00a7948b0eeb1c8776b58",
+    "new_docs": {
+      "https://www.treasurer.ca.gov/sites/default/files/cdlac/CDLAC_Meeting_Minutes_11-6-2026.pdf": "Minutes"
+    },
+    "new_links": {},
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "cdlac-meetings-2026",
+    "title": "2026 meeting agendas and materials",
+    "type": "change",
+    "url": "https://www.treasurer.ca.gov/meeting/2026"
+  },
+  {
     "added": "December 2026 · California Launches New Housing Finance System · December 30, 2026 | News Article",
     "at": "2026-12-30T15:21:52-08:00",
     "id": "74b9d304aea8c921e40a0549",
