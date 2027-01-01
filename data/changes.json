@@ -1,5 +1,95 @@
 [
   {
+    "added": "Conduit Issuer Program Key Dates",
+    "at": "2027-01-01T13:12:47-08:00",
+    "id": "dc562e4750887fc61805e131",
+    "new_docs": {
+      "https://www.calhfa.ca.gov/multifamily/programs/forms/keydates-conduit-issuer.pdf": "Conduit Issuer Program Key Dates"
+    },
+    "new_links": {},
+    "removed": "",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "calhfa-programs",
+    "title": "Multifamily financing programs",
+    "type": "change",
+    "url": "https://www.calhfa.ca.gov/multifamily/programs/"
+  },
+  {
+    "added": "Sustainability Update · At a public hearing on March 15, 2024, the California Coastal Commission certified the Sustainability Update Local Coastal Program Amendment. The Sustainability Update is now in effect! · Sustainability Update",
+    "at": "2027-01-01T13:12:47-08:00",
+    "id": "c0732a228a0a96415d70fded",
+    "new_docs": {},
+    "new_links": {
+      "https://cdi.santacruzcountyca.gov/Planning/PolicyPlanning/SustainabilityUpdate.aspx": "Sustainability Update"
+    },
+    "removed": "Explore Permit Services · Learn more about types of Building permits, processing times, and more, so that you can develop a realistic timeline for your project. · Explore Permit Services",
+    "removed_docs": {},
+    "removed_links": {
+      "https://www.santacruzcountyca.gov/VisionSantaCruz/CommunityResults/PermitCenter.aspx": "Explore Permit Services"
+    },
+    "source": "santa-cruz-county",
+    "title": "Housing announcements",
+    "type": "change",
+    "url": "https://cdi.santacruzcountyca.gov/Planning/Housing.aspx"
+  },
+  {
+    "added": "Inclement Weather Shelter beds activated for January 1, 2027.",
+    "at": "2027-01-01T13:12:47-08:00",
+    "id": "9b256ec07d0fa53a2989b5a0",
+    "new_docs": {},
+    "new_links": {},
+    "removed": "Inclement Weather Shelter beds activated for December 31, 2026 and January 1, 2027.",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "sdhc-press",
+    "title": "Commission funding announcements",
+    "type": "change",
+    "url": "https://sdhc.org/about-us/media-center/news-releases/"
+  },
+  {
+    "added": "Inclement Weather Shelter beds activated for January 1, 2027.",
+    "at": "2027-01-01T13:12:47-08:00",
+    "id": "8e6b07c921602b8558db71bf",
+    "new_docs": {},
+    "new_links": {},
+    "removed": "Inclement Weather Shelter beds activated for December 31, 2026 and January 1, 2027.",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "sdhc-development",
+    "title": "Available development funds",
+    "type": "change",
+    "url": "https://sdhc.org/doing-business-with-us/developers/available-funding/"
+  },
+  {
+    "added": "Last Updated | January 1, 2027 at 5:18 PM (UTC+00:00) · File size: 961 KB · Last updated Jan 1, 2027",
+    "at": "2027-01-01T13:12:47-08:00",
+    "id": "844c9fc7a727cca6946e4680",
+    "new_docs": {},
+    "new_links": {},
+    "removed": "Last Updated | December 25, 2026 at 5:12 PM (UTC+00:00) · File size: 961 KB · Last updated Dec 25, 2026",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "hcd-land-catalog",
+    "title": "Surplus notice data catalog",
+    "type": "change",
+    "url": "https://data.ca.gov/@california-department-of-housing-and-community-development/surplus-land-act-notices-of-availability-received"
+  },
+  {
+    "added": "Inclement Weather Shelter beds activated for January 1, 2027.",
+    "at": "2027-01-01T13:12:47-08:00",
+    "id": "543719a4677474f63d9ecc52",
+    "new_docs": {},
+    "new_links": {},
+    "removed": "Inclement Weather Shelter beds activated for December 31, 2026 and January 1, 2027.",
+    "removed_docs": {},
+    "removed_links": {},
+    "source": "fund-san-diego-fy27",
+    "title": "FY 2027 rental development NOFA issuance",
+    "type": "change",
+    "url": "https://sdhc.org/news-release/fy2027-nofa/"
+  },
+  {
     "added": "Get involved · Volunteer or attend public meetings, events, etc to get involved in the conversation! · Get involved",
     "at": "2026-12-31T12:49:18-08:00",
     "id": "bb8701735ad8effc7a32e349",

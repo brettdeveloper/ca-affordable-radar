@@ -38,12 +38,12 @@
     "Prepare Your Application Package",
     "Getting ready to submit a building permit application? Our Prepare Your Application Package webpage provides guidance on preparing documents for electronic submission through ePlan.",
     "Prepare Your Application Package",
-    "Explore Permit Services",
-    "Learn more about types of Building permits, processing times, and more, so that you can develop a realistic timeline for your project.",
-    "Explore Permit Services",
     "Get involved",
     "Volunteer or attend public meetings, events, etc to get involved in the conversation!",
     "Get involved",
+    "Sustainability Update",
+    "At a public hearing on March 15, 2024, the California Coastal Commission certified the Sustainability Update Local Coastal Program Amendment. The Sustainability Update is now in effect!",
+    "Sustainability Update",
     "View MoreSubscribe to News"
   ],
   "links": {
@@ -57,6 +57,7 @@
     "https://cdi.santacruzcountyca.gov/Planning/Housing/MeasureJAffordableHousingProgram.aspx": "Measure J Affordable Housing Program",
     "https://cdi.santacruzcountyca.gov/Planning/Housing/RHNAHousingProduction.aspx": "RHNA Housing Production",
     "https://cdi.santacruzcountyca.gov/Planning/Housing/StateandFederalGrants.aspx": "State and Federal Grants",
+    "https://cdi.santacruzcountyca.gov/Planning/PolicyPlanning/SustainabilityUpdate.aspx": "Sustainability Update",
     "https://cdi.santacruzcountyca.gov/Portals/35/CDI/Planning/Housing/2026%20AFH%208_10_26_1.pdf": "Affordable Housing Guidelines",
     "https://cdi.santacruzcountyca.gov/Portals/35/CDI/Planning/Housing/SC County Inclusionary Housing Feasibility Study.pdf?ver=1Di9mEDLfDTe79gMbFvMDg%3D%3D": "SC County Inclusionary Housing Feasibility Study",
     "https://cdi.santacruzcountyca.gov/Portals/35/CDI/Planning/Housing/SC County_Residential Nexus Study Report_9 1 26.pdf": "SC County Residential Nexus Study Report 9-1-26",
@@ -65,8 +66,7 @@
     "https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/ApplyforaBuildingPermit/ResidentialPermits/CaminoIntroductionPage.aspx": "Expanded Camino Online Guides",
     "https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/FeesPayments/FeeNexusStudies.aspx": "Proposed Fire Impact Fee adoption",
     "https://cdi.santacruzcountyca.gov/UPC/GetInvolved.aspx": "Get involved",
-    "https://www.hcd.ca.gov/grants-and-funding/income-limits/state-and-federal-income-rent-and-loan-value-limits": "State Income Limits",
-    "https://www.santacruzcountyca.gov/VisionSantaCruz/CommunityResults/PermitCenter.aspx": "Explore Permit Services"
+    "https://www.hcd.ca.gov/grants-and-funding/income-limits/state-and-federal-income-rent-and-loan-value-limits": "State Income Limits"
   },
   "title": "Housing"
 }
